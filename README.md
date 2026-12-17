@@ -7,8 +7,13 @@ index.html      the page; all the text lives here
 styles.css      all styling; colours, radii and spacing are set in the :root block at the top
 script.js       scroll reveals and the footer year
 photo.jpg       his portrait, 400x400, shown as the round avatar in the hero
+project-calibration-dashboard.jpg   screenshot of his calibration app: monthly follow-up
+project-calibration-register.jpg    screenshot: the instrument register
+project-calibration-certificate.jpg screenshot: one instrument's card and certificates
 README.md       this file
 ```
+
+The three project screenshots are JPEGs taken from a demo copy of his calibration app, filled with invented instruments, dates and certificate numbers. They are ordinary files next to the HTML, not hotlinked from anywhere.
 
 Open `index.html` in a browser to see it. Nothing else is needed.
 
@@ -37,14 +42,12 @@ Everything below is inside `index.html`. Each item is a small, obvious block; se
 
 **Experience.** Three entries: Computer Technician / IT Help Desk at Helwan Foundries (Sep 2009 – Present), IT – Quality Department (Nov 2009 – Present), and Aman Hospital receptionist (Oct 2022 – Nov 2023, part-time). The dates and titles came from him directly on Dec 17, 2026. When the quality role ends or the title changes, edit the `<span class="job-dates">` line and the `<h3>` of that entry.
 
-**Projects.** Two placeholder cards sit under "Projects". When a real piece of work exists:
+**Projects.** The first card is real: the calibration system he built and the department uses, with three screenshots. The second card is still a placeholder marked "Planned".
 
-1. Replace the card's title, paragraph and status ("In progress" becomes the date, or delete the status line).
-2. Add a link to the finished file or dashboard:
-   `<p class="project-foot"><a href="LINK">Open the report</a></p>`
-3. When both placeholders are replaced, delete the sentence about the section holding real work.
-
-Do not add a project that was not built, and do not put real company data in a public file. The plan is sample data with the same shape as the factory work.
+- To add a screenshot or replace one, drop a JPEG in the same folder and change the `src` of the matching `<img>` in `index.html`. Keep the images about 1200px wide; the page shows them at the panel width.
+- To edit the writing, the text is inside `<article class="project project-feature">`; each paragraph is a plain `<p>`.
+- When the second piece is ready, replace the `Planned` card the same way, and change its status line to `In use` or the date.
+- Never publish real factory data in a screenshot. The demo copy used for these has invented device names, dates and certificate numbers, and the card says so under the images.
 
 **Photo.** The avatar is `photo.jpg`, 400x400, taken from his own LinkedIn profile so it is a picture he already publishes. To change it, overwrite the file with a square JPEG of the same name (400x400 is plenty; the page shows it at 88px). Do not hotlink LinkedIn's image URL: those links expire and break.
 
