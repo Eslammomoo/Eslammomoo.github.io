@@ -40,7 +40,7 @@ The only accent colour is the small dot in the name tag and next to "In progress
 
 Everything below is inside `index.html`. Each item is a small, obvious block; search for the quoted words.
 
-**Experience.** Three entries: Computer Technician / IT Help Desk at Helwan Foundries (Sep 2009 – Present), IT – Quality Department (Nov 2009 – Present), and Aman Hospital receptionist (Oct 2022 – Nov 2023, part-time). The dates and titles came from him directly on Dec 17, 2026. When the quality role ends or the title changes, edit the `<span class="job-dates">` line and the `<h3>` of that entry.
+**Experience.** Two entries: IT – Quality Sector (Help Desk, Reporting & Calibration Records) at Helwan Foundries, Sep 2009 – Present, which is one job covering IT support and the quality sector's records and reporting; and Aman Hospital receptionist (Oct 2022 – Nov 2023, part-time). The title and dates came from him directly on Dec 17, 2026. To change the title or dates, edit the `<h3>` and the `<span class="job-dates">` line of that entry; the bullets sit in the `<ul>` under it.
 
 **Projects.** The first card is real: the calibration system he built and the department uses, with three screenshots. The second card is still a placeholder marked "Planned".
 
